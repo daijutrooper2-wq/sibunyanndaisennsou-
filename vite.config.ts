@@ -13,26 +13,27 @@ export default defineConfig(() => {
       tailwindcss(),
       VitePWA({
         registerType: 'autoUpdate',
+        includeAssets: ['icon.svg', 'apple-touch-icon.png'],
         manifest: {
-          id: '/',
-          name: 'にゃんこ大戦争風タワーディフェンス',
-          short_name: 'にゃんこTD',
-          description: 'スマホの横画面専用の爽快キャットタワーディフェンスゲーム！',
+          id: './',
+          name: '友達大戦争 (TOMODACHI DAISENSO)',
+          short_name: '友達大戦争',
+          description: 'スマホの横画面専用の爽快タワーディフェンスゲーム！',
           theme_color: '#0f172a',
           background_color: '#0f172a',
           display: 'standalone',
           orientation: 'landscape',
-          start_url: '/',
-          scope: '/',
+          start_url: './',
+          scope: './',
           icons: [
             {
-              src: '/pwa-192x192.png',
+              src: './pwa-192x192.png',
               sizes: '192x192',
               type: 'image/png',
               purpose: 'any'
             },
             {
-              src: '/pwa-512x512.png',
+              src: './pwa-512x512.png',
               sizes: '512x512',
               type: 'image/png',
               purpose: 'any'
