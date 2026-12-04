@@ -1,0 +1,6 @@
+{
+  "name": "にゃんこ大戦争風タワーディフェンス",
+  "description": "横画面でプレイする爽快キャットタワーディフェンスゲーム！オープニング、ホーム、オンライン/オフライン選択、バトル画面の完全なフロー。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
